@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vijay Yadav | Python Developer</title>
+    <meta name="description" content="3D Portfolio of Vijay Yadav">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-dark">
+
+    <canvas id="canvas1"></canvas>
+
+    <div id="preloader">
+        <div class="cube-loader">
+            <div class="cube-face front">VY</div>
+            <div class="cube-face back">VY</div>
+            <div class="cube-face right"></div>
+            <div class="cube-face left"></div>
+            <div class="cube-face top"></div>
+            <div class="cube-face bottom"></div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container nav-flex">
+            <a href="#" class="logo">Vijay<span>Yadav</span>.</a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li class="nav-item"><a href="#future" class="nav-link">Future</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <button id="theme-btn" class="theme-btn btn-3d-icon" title="Switch Theme">
+                    <i class="fas fa-cube"></i>
+                </button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content fade-in-3d">
+                <span class="badge-3d">Python Developer</span>
+                <h1 class="glitch-title" data-text="Vijay Yadav">Vijay Yadav</h1>
+                <h2 class="typing-container">I am a <span class="typing-text"></span><span class="cursor">|</span></h2>
+                <p>Disciplined and adaptable developer aiming to build useful software and contribute to company growth.</p>
+                
+                <div class="hero-socials">
+                    <a href="https://www.linkedin.com/in/vijay-yadav-41478428b/" target="_blank" class="social-btn linkedin"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/thevijayyadav/" target="_blank" class="social-btn github"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/vijayyadav.19?igsh=ZXl3czE1OGdmMHNr/" target="_blank" class="social-btn instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="mailto:yadavvijayrajendra@gmail.com" class="social-btn email"><i class="fas fa-envelope"></i></a>
+                </div>
+
+                <div class="hero-btns">
+                    <a href="#projects" class="btn-3d btn-primary"><span>View Projects</span></a>
+                    <a href="#contact" class="btn-3d btn-secondary"><span>Contact Me</span></a>
+                </div>
+            </div>
+            
+            <div class="hero-img-wrapper fade-in-right">
+                <div class="hero-img-3d" data-tilt>
+                    <img src="Vijayimage.jpg" alt="Vijay Yadav Profile">
+                    <div class="floating-icon icon-python"><i class="fab fa-python"></i></div>
+                    <div class="floating-icon icon-db"><i class="fas fa-database"></i></div>
+                    <div class="floating-icon icon-code"><i class="fas fa-code"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-left reveal-3d" data-tilt>
+                    <div class="glass-card">
+                        <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?fit=crop&w=600&h=400" alt="Coding Setup">
+                    </div>
+                </div>
+                <div class="about-right reveal-3d">
+                    <h3>My Journey</h3>
+                    <p>I am a disciplined and adaptable quick learner with a positive attitude. My objective is to become a Python developer in an IT company and use my programming skills to build useful software.</p>
+                    <a href="myresume.pdf" download="Vijay_Yadav_Resume.pdf" class="btn-3d btn-primary mt-20">
+                        <span>Download Resume <i class="fas fa-download"></i></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline-3d">
+                <div class="timeline-item left reveal-3d">
+                    <div class="timeline-content" data-tilt>
+                        <div class="date-badge">2025 - Pursuing</div>
+                        <h3>Master of Computer Applications</h3>
+                        <h4>SVERI's College of Engineering, Pandharpur</h4>
+                        <p>Specializing in advanced computing and software development.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right reveal-3d">
+                    <div class="timeline-content" data-tilt>
+                        <div class="date-badge">2021 - 2024</div>
+                        <h3>Bachelor of Computer Applications</h3>
+                        <h4>S.B.Z. Mahavidyalaya, Barshi</h4>
+                        <p>Built a strong foundation in computer science and programming.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            
+            <div class="portfolio-filter">
+                <button class="btn-3d-filter active" data-filter="all">All</button>
+                <button class="btn-3d-filter" data-filter="web">Web App</button>
+                <button class="btn-3d-filter" data-filter="app">App</button>
+                <button class="btn-3d-filter" data-filter="console">Console</button>
+                <button class="btn-3d-filter" data-filter="personal">Personal</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="project-card-3d" data-category="web" data-tilt>
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?fit=crop&w=500&h=350" alt="Car Rental">
+                            <div class="card-badge">Web System</div>
+                            <h3>Car Rental Booking</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3>Car Rental System</h3>
+                            <p>Online booking system managing customers, bookings, and payments efficiently.</p>
+                            <a href="#" class="btn-3d btn-sm">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card-3d" data-category="personal" data-tilt>
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="https://images.unsplash.com/photo-1611273426725-16d1c752c213?fit=crop&w=500&h=350" alt="Pollution App">
+                            <div class="card-badge">Web App</div>
+                            <h3>Air Pollution Awareness</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3>Pollution App</h3>
+                            <p>Real-time air quality updates and health alerts. Supports English, Hindi, and Marathi.</p>
+                            <a href="#" class="btn-3d btn-sm">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card-3d" data-category="console" data-tilt>
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?fit=crop&w=500&h=350" alt="Console">
+                            <div class="card-badge">Console</div>
+                            <h3>Java Application</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3>Java/Python Logic</h3>
+                            <p>Console-based application demonstrating OOPS concepts and algorithms.</p>
+                            <a href="#" class="btn-3d btn-sm">View Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card-3d empty" data-category="web">
+                    <div class="dashed-content">
+                        <i class="fas fa-plus"></i>
+                        <span>Add Web Project</span>
+                    </div>
+                </div>
+
+                <div class="project-card-3d empty" data-category="app">
+                    <div class="dashed-content">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Add App Project</span>
+                    </div>
+                </div>
+
+                <div class="project-card-3d empty" data-category="console">
+                    <div class="dashed-content">
+                        <i class="fas fa-terminal"></i>
+                        <span>Add Console Project</span>
+                    </div>
+                </div>
+
+                <div class="project-card-3d empty" data-category="personal">
+                    <div class="dashed-content">
+                        <i class="fas fa-user-circle"></i>
+                        <span>Add Personal Project</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="certificates" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Certificates</h2>
+            <div class="cert-grid-3d">
+                <div class="cert-card-3d reveal-3d" data-tilt>
+                    <div class="cert-icon-3d"><i class="fas fa-award"></i></div>
+                    <h3>Programming in Java</h3>
+                    <p>NPTEL Course Certification</p>
+                    <a href="#" class="cert-link">View Credential</a>
+                </div>
+                <div class="cert-card-3d reveal-3d" data-tilt>
+                    <div class="cert-icon-3d"><i class="fas fa-code"></i></div>
+                    <h3>CodeChef Java</h3>
+                    <p>Practice & Problem Solving</p>
+                    <a href="#" class="cert-link">View Profile</a>
+                </div>
+                <div class="cert-card-3d empty reveal-3d">
+                    <div class="dashed-content">
+                        <i class="fas fa-plus"></i>
+                        <span>Add Certificate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="future" class="section">
+        <div class="container">
+            <h2 class="section-title">Future Work</h2>
+            <div class="future-grid">
+                <div class="future-box-3d reveal-3d">
+                    <div class="box-content">
+                        <div class="icon-3d"><i class="fas fa-plus-circle"></i></div>
+                        <h3>Upcoming Project</h3>
+                        <p>Reserved for Future Work</p>
+                    </div>
+                </div>
+                <div class="future-box-3d reveal-3d">
+                    <div class="box-content">
+                        <div class="icon-3d"><i class="fas fa-plus-circle"></i></div>
+                        <h3>Upcoming Project</h3>
+                        <p>Reserved for Future Work</p>
+                    </div>
+                </div>
+                <div class="future-box-3d reveal-3d">
+                    <div class="box-content">
+                        <div class="icon-3d"><i class="fas fa-plus-circle"></i></div>
+                        <h3>Upcoming Project</h3>
+                        <p>Reserved for Future Work</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info-3d reveal-3d">
+                    <h3>Get In Touch</h3>
+                    <p>Feel free to reach out for collaborations or job opportunities.</p>
+                    
+                    <div class="info-card-3d" data-tilt>
+                        <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="info-text">
+                            <h4>Address</h4>
+                            <p>Pandharpur, Maharashtra, 413304</p>
+                        </div>
+                    </div>
+                    <div class="info-card-3d" data-tilt>
+                        <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <p>yadavvijayrajendra@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-card-3d" data-tilt>
+                        <div class="icon-box"><i class="fas fa-phone-alt"></i></div>
+                        <div class="info-text">
+                            <h4>Phone</h4>
+                            <p>+91 89990 38861</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-3d reveal-3d">
+                    <div class="form-header">
+                        <h3>Send Message</h3>
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                    </div>
+                    <form id="contactForm">
+                        <div class="input-group-3d">
+                            <input type="text" name="name" required placeholder=" ">
+                            <label>Name</label>
+                            <span class="focus-border"></span>
+                        </div>
+                        <div class="input-group-3d">
+                            <input type="email" name="email" required placeholder=" ">
+                            <label>Email</label>
+                            <span class="focus-border"></span>
+                        </div>
+                        <div class="input-group-3d">
+                            <textarea name="message" required placeholder=" "></textarea>
+                            <label>Message</label>
+                            <span class="focus-border"></span>
+                        </div>
+                        <button type="submit" class="btn-3d btn-primary block-btn">
+                            <span>Send Message <i class="fas fa-paper-plane"></i></span>
+                        </button>
+                        <p id="formStatus"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Vijay Yadav. Built with <i class="fas fa-heart"></i> & Python.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
